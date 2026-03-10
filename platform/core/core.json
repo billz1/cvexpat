@@ -1,0 +1,10 @@
+{
+    "productId": "82EFA696",
+    "source": "envato",
+    "apiUrl": "https://license.thesky9.com",
+    "apiKey": "EC3610AE9706B1510B0A",
+    "version": "4.1.0",
+    "marketplaceUrl": "https://marketplace.botble.com/api/v1",
+    "marketplaceToken": "395717281f24d7e6f55ed8f2434840be0d2a41ce",
+    "minimumPhpVersion": "8.2.0"
+}
